@@ -33,7 +33,7 @@ jobs:
 
       - name: publish test reports
         if: success() || failure()
-        uses: dorny/test-reporter@d1b5dff021aa968b288b02285a8bf47471c5928a # 3.2.0
+        uses: dorny/test-reporter@14de1c42f731ff496d1e7aab59552145f4d84f13 # 3.3.3
         with:
           name: test report
           path: '**/build/test-results/test/TEST-*.xml'
